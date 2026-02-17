@@ -1,0 +1,13 @@
+[project]
+name = "backend-recomendation-service"
+version = "0.1.0"
+description = "Backend Recommendation Service"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.110.0",
+    "uvicorn>=0.28.0",
+    "asyncpg>=0.29.0",
+    "redis>=5.0.3",
+    "pydantic>=2.6.4",    
+]
