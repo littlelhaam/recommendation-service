@@ -84,7 +84,8 @@ RESTful API สำหรับให้บริการระบบแนะ�
 
 ### Running the Application (การรันระบบ)
 
-1. Clone repository นี้ลงมาที่เครื่องของคุณ:
+- Clone repository นี้ลงมาที่เครื่องของคุณ:
    ```bash
    git clone https://github.com/littlelhaam/recommendation-service.git
    cd recommendation-service
+   docker-compose up -d --build
